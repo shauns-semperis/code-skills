@@ -1,5 +1,15 @@
 [tool.commitizen]
 version = "1.10.0"
-version_files = [".claude-plugin/plugin.json"]
+version_files = [
+  "plugins/csharp-scripting/.claude-plugin/plugin.json",
+  "plugins/docs-mailchimp-voice/.claude-plugin/plugin.json",
+  "plugins/dotnet-conventions/.claude-plugin/plugin.json",
+  "plugins/dotnet-ilspy/.claude-plugin/plugin.json",
+  "plugins/dotnet-microbench/.claude-plugin/plugin.json",
+  "plugins/dotnet-nswag/.claude-plugin/plugin.json",
+  "plugins/durable-comments/.claude-plugin/plugin.json",
+  "plugins/git-conventional-commits/.claude-plugin/plugin.json",
+  "plugins/pandoc-docker/.claude-plugin/plugin.json",
+]
 tag_format = "v$version"
 update_changelog_on_bump = false

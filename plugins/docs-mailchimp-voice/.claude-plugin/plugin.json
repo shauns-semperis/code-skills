@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "docs-mailchimp-voice",
+  "description": "Reviews and rewrites public-facing documentation to sound human and helpful.",
+  "version": "1.10.0",
+  "author": {
+    "name": "shauns-semperis"
+  },
+  "homepage": "https://github.com/shauns-semperis/code-skills#readme",
+  "repository": "https://github.com/shauns-semperis/code-skills",
+  "keywords": [
+    "documentation"
+  ]
+}

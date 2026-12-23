@@ -1,17 +1,99 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "code-skills",
-  "description": "Engineering skills for developer workflow — documentation writing, .NET coding conventions, xUnit testing, OpenAPI client generation, and git commit practices.",
+  "description": "Engineering skills for developer workflow: .NET, documentation, git and document conversion. Install only the plugins you need.",
   "owner": {
     "name": "shauns-semperis"
   },
   "plugins": [
     {
-      "name": "code-skills",
-      "source": "./",
-      "description": "Engineering skills for developer workflow — documentation writing, .NET coding conventions, xUnit testing, OpenAPI client generation, and git commit practices.",
+      "name": "dotnet-conventions",
+      "source": "./plugins/dotnet-conventions",
+      "description": "C# and .NET authoring skills: coding conventions, concise XML docs, xUnit testing practice, and public API design for NuGet packages.",
       "category": "developer-tools",
-      "tags": ["dotnet", "csharp", "testing", "documentation", "git"]
+      "tags": [
+        "dotnet",
+        "csharp",
+        "testing",
+        "documentation"
+      ]
+    },
+    {
+      "name": "csharp-scripting",
+      "source": "./plugins/csharp-scripting",
+      "description": "Runs one-off C# tasks as .NET 10 file-based apps instead of scaffolding a project.",
+      "category": "developer-tools",
+      "tags": [
+        "dotnet",
+        "csharp"
+      ]
+    },
+    {
+      "name": "docs-mailchimp-voice",
+      "source": "./plugins/docs-mailchimp-voice",
+      "description": "Reviews and rewrites public-facing documentation to sound human and helpful.",
+      "category": "developer-tools",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "dotnet-ilspy",
+      "source": "./plugins/dotnet-ilspy",
+      "description": "Decompiles .NET assemblies with ILSpy to inspect NuGet packages or framework internals.",
+      "category": "developer-tools",
+      "tags": [
+        "dotnet",
+        "decompile"
+      ]
+    },
+    {
+      "name": "dotnet-microbench",
+      "source": "./plugins/dotnet-microbench",
+      "description": "Runs quick BenchmarkDotNet comparisons from a single .cs file.",
+      "category": "developer-tools",
+      "tags": [
+        "dotnet",
+        "benchmark"
+      ]
+    },
+    {
+      "name": "dotnet-nswag",
+      "source": "./plugins/dotnet-nswag",
+      "description": "Generates typed API clients from OpenAPI/Swagger specs with the nswag CLI.",
+      "category": "developer-tools",
+      "tags": [
+        "dotnet",
+        "openapi"
+      ]
+    },
+    {
+      "name": "durable-comments",
+      "source": "./plugins/durable-comments",
+      "description": "Keeps code comments few and free of session context such as tickets, versions and dates.",
+      "category": "developer-tools",
+      "tags": [
+        "comments"
+      ]
+    },
+    {
+      "name": "git-conventional-commits",
+      "source": "./plugins/git-conventional-commits",
+      "description": "Writes Conventional Commits messages that explain why a change exists.",
+      "category": "developer-tools",
+      "tags": [
+        "git"
+      ]
+    },
+    {
+      "name": "pandoc-docker",
+      "source": "./plugins/pandoc-docker",
+      "description": "Converts documents between formats using pandoc in Docker, with no local install.",
+      "category": "developer-tools",
+      "tags": [
+        "docker",
+        "documents"
+      ]
     }
   ]
 }

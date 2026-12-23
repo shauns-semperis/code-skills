@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "git-conventional-commits",
+  "description": "Writes Conventional Commits messages that explain why a change exists.",
+  "version": "1.10.0",
+  "author": {
+    "name": "shauns-semperis"
+  },
+  "homepage": "https://github.com/shauns-semperis/code-skills#readme",
+  "repository": "https://github.com/shauns-semperis/code-skills",
+  "keywords": [
+    "git"
+  ]
+}

@@ -26,8 +26,8 @@ which evaluates each query (3 samples) and can tune the description:
 
 ```
 python -m scripts.run_loop \
-  --eval-set skills/csharp-scripting/evals/trigger-evals.json \
-  --skill-path skills/csharp-scripting \
+  --eval-set plugins/csharp-scripting/skills/csharp-scripting/evals/trigger-evals.json \
+  --skill-path plugins/csharp-scripting/skills/csharp-scripting \
   --model <session-model-id> --max-iterations 5 --verbose
 ```
 

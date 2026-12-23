@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "dotnet-conventions",
+  "description": "C# and .NET authoring skills: coding conventions, concise XML docs, xUnit testing practice, and public API design for NuGet packages.",
+  "version": "1.10.0",
+  "author": {
+    "name": "shauns-semperis"
+  },
+  "homepage": "https://github.com/shauns-semperis/code-skills#readme",
+  "repository": "https://github.com/shauns-semperis/code-skills",
+  "keywords": [
+    "dotnet",
+    "csharp",
+    "testing",
+    "documentation"
+  ]
+}

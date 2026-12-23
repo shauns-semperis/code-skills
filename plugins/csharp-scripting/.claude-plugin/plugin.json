@@ -1,13 +1,15 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-  "name": "code-skills",
-  "displayName": "Code Skills",
-  "description": "A collection of engineering skills for developer workflows — spanning .NET, documentation, testing, and version control.",
+  "name": "csharp-scripting",
+  "description": "Runs one-off C# tasks as .NET 10 file-based apps instead of scaffolding a project.",
   "version": "1.10.0",
   "author": {
     "name": "shauns-semperis"
   },
   "homepage": "https://github.com/shauns-semperis/code-skills#readme",
   "repository": "https://github.com/shauns-semperis/code-skills",
-  "keywords": ["dotnet", "csharp", "testing", "documentation", "git"]
+  "keywords": [
+    "dotnet",
+    "csharp"
+  ]
 }
