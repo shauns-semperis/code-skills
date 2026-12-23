@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "pandoc-docker",
+  "description": "Converts documents between formats using pandoc in Docker, with no local install.",
+  "version": "1.10.0",
+  "author": {
+    "name": "shauns-semperis"
+  },
+  "homepage": "https://github.com/shauns-semperis/code-skills#readme",
+  "repository": "https://github.com/shauns-semperis/code-skills",
+  "keywords": [
+    "docker",
+    "documents"
+  ]
+}

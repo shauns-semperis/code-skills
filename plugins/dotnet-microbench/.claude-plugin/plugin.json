@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "dotnet-microbench",
+  "description": "Runs quick BenchmarkDotNet comparisons from a single .cs file.",
+  "version": "1.10.0",
+  "author": {
+    "name": "shauns-semperis"
+  },
+  "homepage": "https://github.com/shauns-semperis/code-skills#readme",
+  "repository": "https://github.com/shauns-semperis/code-skills",
+  "keywords": [
+    "dotnet",
+    "benchmark"
+  ]
+}

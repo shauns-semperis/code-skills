@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "dotnet-ilspy",
+  "description": "Decompiles .NET assemblies with ILSpy to inspect NuGet packages or framework internals.",
+  "version": "1.10.0",
+  "author": {
+    "name": "shauns-semperis"
+  },
+  "homepage": "https://github.com/shauns-semperis/code-skills#readme",
+  "repository": "https://github.com/shauns-semperis/code-skills",
+  "keywords": [
+    "dotnet",
+    "decompile"
+  ]
+}

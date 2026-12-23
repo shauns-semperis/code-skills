@@ -2,7 +2,7 @@
 
 ## Skill structure
 
-Every skill lives in `skills/<skill-name>/` and must contain:
+Every skill lives in `plugins/<plugin-name>/skills/<skill-name>/`. A plugin is the unit users install, so a plugin holds one skill, or several that are only useful together. Each skill must contain:
 
 - **`SKILL.md`** (required) — Skill instructions with YAML frontmatter (`name`, `description`)
 - **`README.md`** (required) — Human-facing summary: what the skill does, when it triggers, any prerequisites (e.g., Docker, .NET SDK). This is for contributors and users browsing the repo, not for Claude.
@@ -27,12 +27,12 @@ Follow the [Anthropic skill authoring best practices](https://platform.claude.co
 
 ## Adding a new skill
 
-1. Create `skills/<skill-name>/`
+1. Create `plugins/<plugin-name>/skills/<skill-name>/` and `plugins/<plugin-name>/.claude-plugin/plugin.json` (copy an existing one; a skill joining an existing plugin needs no new manifest)
 2. Write `SKILL.md` with frontmatter and instructions
 3. Write `README.md` with a human-readable summary
-4. Add the skill to the table in the project `README.md`
+4. Add the plugin to `.claude-plugin/marketplace.json` and its `plugin.json` path to `version_files` in `.cz.toml`, and add the skill to the table in the project `README.md`
 5. If the skill has objectively verifiable output, add test cases in `evals/evals.json`
-6. Update `.claude-plugin/plugin.json` description if the new skill changes the plugin's scope
+6. Update the plugin's `plugin.json` description if the new skill changes its scope
 
 ## Versioning
 
@@ -48,7 +48,7 @@ When you're ready to release, run from the repo root:
 cz bump
 ```
 
-This reads commits since the last tag, determines the semver increment (`feat` → minor, `fix` → patch, breaking → major), updates `.claude-plugin/plugin.json`, and creates a version tag. Push with `git push --follow-tags`.
+This reads commits since the last tag, determines the semver increment (`feat` → minor, `fix` → patch, breaking → major), updates every plugin's `plugin.json` (all plugins share one version), and creates a version tag. Push with `git push --follow-tags`.
 
 ## Commits
 
@@ -78,7 +78,7 @@ Before submitting a skill:
 - [ ] `SKILL.md` has valid frontmatter (`name`, `description`)
 - [ ] `README.md` exists in the skill directory
 - [ ] Skill is listed in the project `README.md` table
-- [ ] Description is third person and under 1,536 characters (Claude Code truncates `description` + `when_to_use` at 1,536 chars in the skill listing)
+- [ ] Description is third person and under 1,024 characters (Copilot's limit; Claude Code truncates at 1,536) and `name` matches the folder name
 - [ ] File paths use forward slashes
 - [ ] No time-sensitive information
 - [ ] Tested with at least 2-3 realistic prompts
