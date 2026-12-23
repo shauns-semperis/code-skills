@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-  "name": "docs-mailchimp-voice",
+  "name": "public-docs-voice",
   "description": "Reviews and rewrites public-facing documentation to sound human and helpful.",
   "version": "2.0.0",
   "author": {

@@ -1,9 +1,9 @@
 ---
-name: docs-mailchimp-voice
+name: public-docs-voice
 description: Use when writing or reviewing public-facing documentation (READMEs, API docs, tutorials, guides, changelogs) that sounds robotic, formal, or overly academic
 ---
 
-# Mailchimp Voice for Documentation
+# Public Docs Voice
 
 ## Overview
 Write public documentation like a knowledgeable teammate helping someone get unstuck—clear, human, and helpful.

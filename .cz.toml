@@ -2,7 +2,7 @@
 version = "2.0.0"
 version_files = [
   "plugins/csharp-scripting/.claude-plugin/plugin.json",
-  "plugins/docs-mailchimp-voice/.claude-plugin/plugin.json",
+  "plugins/public-docs-voice/.claude-plugin/plugin.json",
   "plugins/dotnet-conventions/.claude-plugin/plugin.json",
   "plugins/dotnet-ilspy/.claude-plugin/plugin.json",
   "plugins/dotnet-microbench/.claude-plugin/plugin.json",
