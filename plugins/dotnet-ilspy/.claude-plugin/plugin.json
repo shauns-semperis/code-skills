@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "dotnet-ilspy",
   "description": "Decompiles .NET assemblies with ILSpy to inspect NuGet packages or framework internals.",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "author": {
     "name": "shauns-semperis"
   },
