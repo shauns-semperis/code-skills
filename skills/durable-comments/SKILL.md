@@ -72,25 +72,14 @@ The poison-message explanation moves to the README section the pointer names. Th
 
 ## When the user asks for the story in the code
 
-*"Comment this so we never lose it"*, *"note the version we were on"*, *"this cost me an evening"*: put the durable part, the constraint the incident taught, in the comment. Put the story in the commit message or your report. Then tell the user where each part went, so they know nothing was lost. *"Retries must finish inside the idempotency TTL"* outlives the outage that taught it.
+*"Comment this so we never lose it"*, *"note the version we were on"*, *"this cost me an evening"*: put the constraint the incident taught in the comment (*"Retries must finish inside the idempotency TTL"* outlives the outage), and the story in the commit message or your report. Tell the user where each part went so they know nothing was lost. Shortening a comment loses nothing: the rest moves to the commit, which `git blame` links to the line.
 
 ## Read it back
 
 For each comment you added or touched:
 
 - Would it still be true if the ticket closed, the version changed, or a year passed?
-- Does it describe the code, or the change?
-- Would the code be clear without it?
+- Does it describe the code, or the change? Would the code be clear without it?
 - Did the session facts land somewhere dated: the commit, the PR, or your report?
 
-## Rationalizations
-
-| Excuse | Reality |
-|---|---|
-| "The reviewer needs to know why I changed it." | The reviewer reads the PR. The comment is read for years after the PR closes. |
-| "It's the version we're on, so it's accurate." | Accurate until the next bump. Bumps don't touch comments, so it goes stale silently. |
-| "I wrote 'as of' / 'currently', so it's labeled." | Labels don't stop decay. The reader trusts the fact before noticing the label. |
-| "The ticket number helps traceability." | A bare ticket ID is fine where the repo does that. The story around it is not, and `git blame` already links the commit. |
-| "It's config; they need the backstory not to break it." | They need the rule and what breaks. The backstory is for the commit. |
-| "The user asked me to record all of it." | Record all of it, in the commit message or your report, and say so. Put the constraint in the code. |
-| "Shortening it loses information." | It moves to the commit, which `git blame` links to this line. |
+A bare ticket ID is fine where the repo's own convention uses one. The story around it is not.

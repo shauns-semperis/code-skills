@@ -21,4 +21,5 @@ For each version, date, name or number in a comment: if it changed tomorrow, wou
 |------|---------|
 | `SKILL.md` | Skill instructions |
 | `evals/evals.json` | Behavioural test cases: comments after an incident, a ticket, a version bump, an upstream workaround, and a cleanup pass |
+| `evals/trigger-evals.json` | 8 queries that should trigger the skill and 8 near-misses that should not (changelogs, ADRs, commit messages, README sections) |
 | `evals/fixtures/` | Small repos each eval runs against |

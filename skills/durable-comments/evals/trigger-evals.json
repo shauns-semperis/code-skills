@@ -1,0 +1,19 @@
+[
+  {"query": "fixed the retry bug in client.py, now add a comment explaining what went wrong so nobody repeats it", "should_trigger": true},
+  {"query": "bump node to 22 in the Dockerfile and ci.yml and keep any comments in sync", "should_trigger": true},
+  {"query": "Ticket PLAT-412: add rate limiting to the upload endpoint. Add a comment so people know why it's there", "should_trigger": true},
+  {"query": "clean up the comments in src/orders/export.py, the last agent left a mess", "should_trigger": true},
+  {"query": "work around the upstream bug in the yaml parser and leave a note for whoever touches this next", "should_trigger": true},
+  {"query": "review the comments in my PR diff, are any of them going to rot?", "should_trigger": true},
+  {"query": "we upgraded to EF Core 9 this morning and had to change the cascade setting in AppDbContext; leave a comment in the Dockerfile and the config explaining the change", "should_trigger": true},
+  {"query": "add a comment above this regex in deploy.sh so we don't lose why it's shaped like that", "should_trigger": true},
+
+  {"query": "add a GetByEmailAsync method to UserRepository and wire it into DI", "should_trigger": false},
+  {"query": "write a README section on how to deploy this service", "should_trigger": false},
+  {"query": "write a changelog entry for the 2.3 release covering the retry fix", "should_trigger": false},
+  {"query": "write a commit message for the staged changes", "should_trigger": false},
+  {"query": "explain what this function does, I can't follow it", "should_trigger": false},
+  {"query": "write an ADR recording why we picked Postgres over Mongo, with dates and the people involved", "should_trigger": false},
+  {"query": "the webhook handler throws a NullReference on line 88, fix it", "should_trigger": false},
+  {"query": "rename the variable `cfg` to `settings` across the repo", "should_trigger": false}
+]
