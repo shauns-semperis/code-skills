@@ -29,8 +29,8 @@
       ]
     },
     {
-      "name": "docs-mailchimp-voice",
-      "source": "./plugins/docs-mailchimp-voice",
+      "name": "public-docs-voice",
+      "source": "./plugins/public-docs-voice",
       "description": "Reviews and rewrites public-facing documentation to sound human and helpful.",
       "category": "developer-tools",
       "tags": [

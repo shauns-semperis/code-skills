@@ -8,7 +8,7 @@ Engineering skills for Claude Code, packaged as separately installable plugins â
 |-------|--------|-------------|
 | `csharp-scripting` | `csharp-scripting` | Runs one-off C# tasks as .NET 10 file-based apps (`dotnet run file.cs`) instead of scaffolding a project |
 | `git-conventional-commits` | `git-conventional-commits` | Writes commit messages that explain *why* changes exist, following the Conventional Commits spec |
-| `docs-mailchimp-voice` | `docs-mailchimp-voice` | Reviews and rewrites public-facing documentation (READMEs, guides, changelogs) to sound human and helpful |
+| `public-docs-voice` | `public-docs-voice` | Reviews and rewrites public-facing documentation (READMEs, guides, changelogs) to sound human and helpful |
 | `durable-comments` | `durable-comments` | Keeps code comments few and free of session context (tickets, versions, dates, debugging story) that the code doesn't depend on |
 | `documenting-csharp-code` | `dotnet-conventions` | Enforces concise C# XML doc comments â€” one-sentence summaries, proper `<see cref="">` tags, no boilerplate |
 | `dotnet-coding-conventions` | `dotnet-conventions` | Applies idiomatic C# 12+ conventions: null guards, collection expressions, logging with `[LoggerMessage]`, and more |
@@ -30,7 +30,7 @@ Each plugin installs on its own. Add the marketplace once, then pick what you ne
 /reload-plugins
 ```
 
-Plugins: `dotnet-conventions` (coding-conventions, documenting-csharp-code, testing-xunit-effectively, dotnet-public-api-design), `csharp-scripting`, `dotnet-ilspy`, `dotnet-microbench`, `dotnet-nswag`, `docs-mailchimp-voice`, `durable-comments`, `git-conventional-commits`, `pandoc-docker`.
+Plugins: `dotnet-conventions` (coding-conventions, documenting-csharp-code, testing-xunit-effectively, dotnet-public-api-design), `csharp-scripting`, `dotnet-ilspy`, `dotnet-microbench`, `dotnet-nswag`, `public-docs-voice`, `durable-comments`, `git-conventional-commits`, `pandoc-docker`.
 
 ### Local / development
 
