@@ -1,28 +1,27 @@
 ---
 name: documenting-csharp-code
-description: Guides C# developers in writing and reviewing comments and XML documentation that remain useful, durable, contract-focused, and concise
+description: Guides C# developers in writing and reviewing XML documentation that remains useful, durable, contract-focused, and concise
 ---
 
 # Documenting C# Code
 
-Write for a maintainer who sees the completed code without knowing the task or implementation history. Comments and documentation describe the code as it exists; they are not a changelog.
+Write for a reader who sees the completed code without knowing the task or implementation history. XML documentation describes the code as it exists; it is not a changelog.
 
 ## When to Use
 
-Use when writing or reviewing C# comments or XML documentation, especially public API documentation.
+Use when writing or reviewing C# XML documentation, especially public API documentation.
 
-## Decide Whether to Comment
+## Decide Whether to Document
 
-Prefer self-explanatory code. Before writing a comment, consider whether clearer names, types, structure, or control flow would explain the code better.
+Prefer self-explanatory code. Before writing documentation, consider whether clearer names, types, structure, or control flow would explain the code better.
 
-Omit a comment when it only:
+Omit documentation when it only:
 
-- Restates a name, type, signature, or obvious control flow.
-- Describes what the next line does.
+- Restates a name, type, or signature.
 - Documents an obvious property, constructor, or CRUD operation.
 - Exists to satisfy documentation coverage.
 
-Add a comment only when it provides durable information a maintainer cannot readily get from the code. Useful subjects include non-obvious constraints, invariants, compatibility requirements, external-system behavior, edge cases, ordering or concurrency guarantees, and externally observable semantics.
+Add documentation only when it provides durable information a reader cannot readily get from the code. Useful subjects include non-obvious constraints, invariants, compatibility requirements, external-system behavior, edge cases, ordering or concurrency guarantees, and externally observable semantics.
 
 ## Keep XML Documentation Timeless
 
@@ -34,11 +33,7 @@ Describe the capability or permanent constraint instead of who requested or uses
 
 A commercial or compliance rationale is not this kind of requirement, even when it is phrased as a general-sounding fact: a partner's contract terms, a customer's audit requirement, a margin or surcharge calculation, or a specific deal. This applies to shared code as much as to code written for one caller — a rule added for one partner or customer, once it lives in a method every caller shares, must read as a platform rule in its XML documentation, not as that caller's reason for the rule. State the rule the code enforces (the threshold, the condition, the exception) and leave out whose contract, audit, or cost model produced it.
 
-This strictness is specific to XML documentation. Inline comments are a different audience and a different rule — see below.
-
-## Choose the Right Documentation
-
-### XML documentation
+## Write the XML Documentation
 
 Document public API contracts: behavior observable by callers, meaningful parameter or return semantics, side effects, exceptions, idempotency, ordering, concurrency, ownership, and limitations. Do not document private implementation details as public contract.
 
@@ -55,17 +50,9 @@ Use `<remarks>` only for contract context that does not belong in the summary. K
 
 Describe exception conditions directly in `<exception>` text; omit “Thrown when.” Use separate exception tags when the conditions need to be distinguished.
 
-### Inline comments
+## Review Every XML Documentation Comment
 
-Inline (`//`) comments are read by a maintainer browsing the same codebase, not by a consumer of generated documentation — a different audience from XML docs, with more latitude. A trailing reference to a ticket, work item, or PR (for example `// see JIRA-1234`) is a legitimate way to link a line to its history and is not a problem to fix.
-
-Explain why the implementation must preserve a non-obvious behavior, not what the next line does. Prefer a concise explanation of the constraint or consequence. If a comment becomes inaccurate when implementation details change but the contract does not, it likely belongs in code or should be removed.
-
-Whatever an inline comment says, do not let it substitute for, or migrate into, the XML documentation on the member it annotates — the strict rule above applies there regardless of what the inline comment nearby says.
-
-## Review Every Comment
-
-For each added or modified **XML documentation** comment, check:
+For each added or modified XML documentation comment, check:
 
 - Would it make sense to a new cloner with no history on this code?
 - Does it explain a useful contract, constraint, reason, or edge case?
@@ -75,4 +62,4 @@ For each added or modified **XML documentation** comment, check:
 - Could clearer code remove the need for it?
 - Will it remain accurate as implementation details evolve?
 
-Delete or rewrite XML documentation that fails these checks. Inline comments only need the lighter bar above. See [examples.md](examples.md) for C# examples, including patterns drawn from application code.
+Delete or rewrite XML documentation that fails these checks. See [examples.md](examples.md) for C# examples, including patterns drawn from application code.
