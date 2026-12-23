@@ -131,6 +131,22 @@ public void IsValid_InvalidEmails_ReturnsFalse(string email)
 - Use `NullLogger<T>.Instance` instead of mocking `ILogger<T>`
 - Use `Options.Create(...)` instead of mocking `IOptions<T>`
 
+### Test Names
+
+Match the naming convention the test project already uses, as long as a CI log line alone says what broke and the name describes behavior, not fixture or test data.
+
+If the project has no common convention, or its convention fails that bar, name new tests `Unit_Scenario_Expectation`: always three segments. Leave existing tests alone.
+
+| Segment | Holds | Example |
+|---------|-------|---------|
+| Unit | The class or method under test | `OrderValidator` |
+| Scenario | The condition, in terms of behavior, not test data | `NullOrder` |
+| Expectation | The observable outcome | `ReturnsInvalid` |
+
+- Don't list every property a test asserts. The list goes stale. Put the specifics in the assertions.
+- Don't drop the scenario or the expectation to keep a name short. Use a `[Theory]` instead of one method per state.
+- Keep fixture and data values out of the name (see Mistake 1).
+
 ### When to Use [Theory]
 
 | Pattern | Use Theory? | Why |
