@@ -1,5 +1,5 @@
 [tool.commitizen]
-version = "3.0.0"
+version = "3.1.0"
 version_files = [
   "plugins/csharp-scripting/.claude-plugin/plugin.json",
   "plugins/public-docs-voice/.claude-plugin/plugin.json",
